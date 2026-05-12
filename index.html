@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankitha - Portfolio</title>
+    <meta name="description" content="Professional portfolio of Ankitha. Discover my projects, education, and resume.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo pink-text">A<span class="gold-text">.</span></div>
+        <div class="hamburger">☰</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content fade-in">
+                <h2 class="gold-text">Hello, I'm</h2>
+                <h1 class="pink-text">Ankitha</h1>
+                <p class="subtitle animate-on-scroll">A passionate professional dedicated to creating exceptional experiences.</p>
+                
+                <div class="hero-buttons animate-on-scroll delay-1">
+                    <a href="Ankitha_SP_Resume.pdf" target="_blank" class="btn btn-primary">View Resume</a>
+                    <a href="Ankitha_SP_Resume.pdf" download class="btn btn-gold">Download Resume</a>
+                </div>
+            </div>
+            
+            <div class="hero-image fade-in delay-2">
+                <div class="image-wrapper">
+                    <img src="ankitha wt photo.png" alt="Ankitha" />
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <style>
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 80vh;
+            gap: 2rem;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-content h2 {
+            font-size: 2rem;
+            margin-bottom: -10px;
+            font-weight: 400;
+        }
+
+        .hero-content h1 {
+            font-size: 5rem;
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+            text-shadow: 0 0 20px rgba(217, 138, 150, 0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            max-width: 500px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .image-wrapper {
+            position: relative;
+            width: 350px;
+            height: 350px;
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            background: linear-gradient(45deg, var(--primary-pink), var(--accent-gold));
+            box-shadow: 0 0 30px rgba(217, 138, 150, 0.2);
+            animation: morph 8s ease-in-out infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border: 4px solid var(--bg-card);
+        }
+
+        .image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @keyframes morph {
+            0% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            50% { border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%; }
+            100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding-top: 2rem;
+            }
+
+            .hero-content h1 {
+                font-size: 4rem;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-image {
+                justify-content: center;
+                margin-bottom: 2rem;
+            }
+
+            .image-wrapper {
+                width: 250px;
+                height: 250px;
+            }
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications - Ankitha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo pink-text">A<span class="gold-text">.</span></div>
+        <div class="hamburger">☰</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certifications.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="header-with-action animate-on-scroll">
+            <h1 class="section-title" style="margin-bottom: 0;">My <span class="pink-text">Certifications</span></h1>
+            <p class="subtitle text-center mt-2">More certificates will be added here soon.</p>
+        </div>
+        
+        <div class="cert-grid mt-4">
+            <!-- Certification 1 -->
+            <div class="cert-card card animate-on-scroll">
+                <div class="cert-icon">🏆</div>
+                <h3 class="gold-text">Advanced Web Development</h3>
+                <p class="cert-issuer">Udemy • 2023</p>
+                <a href="#" class="btn btn-gold btn-sm mt-3" onclick="alert('Certificate preview will be available soon!')">View Certificate</a>
+            </div>
+
+            <!-- Certification 2 -->
+            <div class="cert-card card animate-on-scroll delay-1">
+                <div class="cert-icon">🏅</div>
+                <h3 class="gold-text">UI/UX Design Principles</h3>
+                <p class="cert-issuer">Coursera • 2022</p>
+                <a href="#" class="btn btn-gold btn-sm mt-3" onclick="alert('Certificate preview will be available soon!')">View Certificate</a>
+            </div>
+            
+            <!-- Certification Placeholder -->
+            <div class="cert-card card animate-on-scroll delay-2" style="border: 2px dashed rgba(217, 138, 150, 0.3); background: transparent;">
+                <div class="cert-icon" style="color: var(--text-muted); opacity: 0.5;">➕</div>
+                <h3 class="gold-text" style="color: var(--text-muted);">Future Certification</h3>
+                <p class="cert-issuer">Coming Soon</p>
+            </div>
+        </div>
+    </main>
+
+    <style>
+        .header-with-action {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mt-2 {
+            margin-top: 0.5rem;
+        }
+
+        .mt-4 {
+            margin-top: 3rem;
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .cert-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+
+        .cert-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            filter: drop-shadow(0 0 10px rgba(223, 177, 99, 0.3));
+        }
+
+        .cert-issuer {
+            color: var(--text-muted);
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .btn-sm {
+            padding: 0.5rem 1.5rem;
+            font-size: 0.9rem;
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>
